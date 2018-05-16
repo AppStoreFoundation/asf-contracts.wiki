@@ -14,14 +14,38 @@
 ```javascript
 
 const AddressProxy = artifacts.require("./AddressProxy.sol");
-const network = process.argv[5] || 'development';
 const web3 = require('web3');
 
 module.exports = function(callback) {
  var instance = AddressProxy.at('0xE112a13984c2eF19DBeE98E3eDa79e90DB51f0e6');
- instance.addAddress('contractName', '0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db').then(console.log)
+ instance.addAddress('appcoins', '0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db').then(console.log)
 };
 ```
 
+### How to get the contract address
 
-### How to get the contract
+```javascript
+
+if (typeof web3 !== 'undefined') {
+  // Use Mist/MetaMask's provider
+  window.web3 = new Web3(web3.currentProvider);
+} else {
+  const infuraKey = 'your infura key...';
+  window.web3 = new Web3(new Web3.providers.HttpProvider(https://mainnet.infura.io/infuraKey));
+}
+
+const addressProxyAbi = ['AddressProxyAbi...'];
+const addressProxyAddress = '0xE112a13984c2eF19DBeE98E3eDa79e90DB51f0e6';
+
+const contractAddressProxy = new web3.eth.Contract(addressProxyAbi, addressProxyAddress);
+
+contractAddressProxy.methods.getContractAddressById(web3.utils.fromAscii('appcoins')).call(function(err, address) {
+                if(!err) {
+                    resolve(address);
+                } else {
+                    reject();
+                }
+            })
+
+
+```
