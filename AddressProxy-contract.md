@@ -10,7 +10,6 @@
 ### How to test
 
 ### How to add a new contract
-
 * Create
 
 ### How to get the contract
