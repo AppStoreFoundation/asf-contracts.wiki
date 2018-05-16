@@ -8,6 +8,7 @@
 </dl>
 
 ### How to test
+[See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
 
 ### How to add a new contract
 * Create
