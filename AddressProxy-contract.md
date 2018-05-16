@@ -11,6 +11,10 @@
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
 
 ### How to add a new contract address using truffle
+
+1. Initiate the AddressPorxy
+2. Call the method addAddress.
+
 ```javascript
 
 const AddressProxy = artifacts.require("./AddressProxy.sol");
