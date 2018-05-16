@@ -28,6 +28,12 @@ module.exports = function(callback) {
 
 ### How to get the contract address
 
+
+1. Initiate the [Web3](https://github.com/ethereum/web3.js/)
+2. Initiate the AddressProxy
+3. Call the method getAddreddById
+
+
 ```javascript
 
 if (typeof web3 !== 'undefined') {
