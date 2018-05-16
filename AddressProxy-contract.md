@@ -1,5 +1,3 @@
-# AddressProxy contract
-
 ### Features
 <dl>
   <dt>Get contract address</dt>
