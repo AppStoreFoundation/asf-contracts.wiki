@@ -26,6 +26,25 @@ module.exports = function(callback) {
 };
 ```
 
+If you want to change the main addresses (AppCoins, Advertisemtn, Abi) at the same time, you can follow these steps:
+1. copy the file .env.example to .env
+```sb
+$  cd /path/of/the/project
+$  cd deploy
+$  cp .env.example .env
+```
+2. Edit the .env file
+3. Use the the command for the following networks:  
+    A. Development network  
+       _npm run address_
+
+    B. Ropsten network  
+       _npm run address:ropstem_
+
+    C. Mainnet network  
+       _npm run address:main_
+
+
 ### How to get the contract address
 
 
