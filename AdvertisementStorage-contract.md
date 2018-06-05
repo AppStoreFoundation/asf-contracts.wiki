@@ -20,7 +20,7 @@ If you want to add another advertisement address to the Advertisement you can fo
 1. Edit the .env file to add the new advertisement address
 2. Use the the command for the following networks:  
     A. Development network  
-       _npm run storage
+       _npm run storage_
 
     B. Ropsten network  
        _npm run storage:ropstem_
