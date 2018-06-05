@@ -4,7 +4,7 @@
   <dd>Create or update a campaign</dd>
 
   <dt>Get campaign</dt>
-  <dd>Get the latest version of the campaign</dd>
+  <dd>Get the campaign by id</dd>
 </dl>
 
 ### How to test
