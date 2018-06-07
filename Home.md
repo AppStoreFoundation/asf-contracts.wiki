@@ -1,6 +1,6 @@
 <p align="center">
   <img width="300" height="300" src="https://www.appstorefoundation.org/img/image-appcoinsLogo.svg">
-  <H1>AppCoins</H1>
+  <h1 align="center" >AppCoins</h1>
 </p>
 
 
