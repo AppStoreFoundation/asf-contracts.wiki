@@ -7,9 +7,9 @@
 
 **Development**
 
-* [Getting Started]()
-* [Test]()
-* [Contributing](https://github.com/AppStoreFoundation/asf-contracts/wiki/Contributing-to-AppCoins-Protocol-smart-contracts)
+* [Getting Started](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#getting-started)
+* [Test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
+* [Contributing](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#contributing)
 
 
 **Other**
