@@ -79,8 +79,8 @@ contractAddressProxy.methods.getContractAddressById(web3.utils.fromAscii('appcoi
 
 ```
 
-### Available contracts
-As of today the available contracts are:
+### Available contracts address
+As of today the available contract addresses  are:
 
 1. mainnet
 * advertisement
