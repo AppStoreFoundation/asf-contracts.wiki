@@ -78,3 +78,18 @@ contractAddressProxy.methods.getContractAddressById(web3.utils.fromAscii('appcoi
 
 
 ```
+
+### Available contracts
+As of today the available contracts are:
+
+1. mainnet
+  1.1. advertisement
+  1.2. appcoins
+  1.3. appcoinsiab
+
+2. ropsten
+  2.1. advertisement
+  2.2. appcoins
+  2.3. appcoinsiab
+
+
