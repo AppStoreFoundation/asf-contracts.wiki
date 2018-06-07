@@ -10,3 +10,9 @@
 * [Getting Started]()
 * [Test]()
 * [Contributing](https://github.com/AppStoreFoundation/asf-contracts/wiki/Contributing-to-AppCoins-Protocol-smart-contracts)
+
+
+**Other**
+
+* [FAQ](https://github.com/AppStoreFoundation/asf-contracts/wiki/FAQ)
+
