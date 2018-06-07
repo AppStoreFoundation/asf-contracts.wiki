@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="460" height="300" src="https://www.appstorefoundation.org/img/image-appcoinsLogo.svg">
+  <img width="460" height="460" src="https://www.appstorefoundation.org/img/image-appcoinsLogo.svg">
 </p>
 
 Welcome to the asf-contracts wiki!
