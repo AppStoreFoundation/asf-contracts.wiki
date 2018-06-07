@@ -1,6 +1,6 @@
-![AppCoins logo](https://www.appstorefoundation.org/img/image-appcoinsLogo.svg)
-
-***
+<p align="center">
+  <img width="460" height="300" src="https://www.appstorefoundation.org/img/image-appcoinsLogo.svg">
+</p>
 
 Welcome to the asf-contracts wiki!
  - [AddressProxy contract](https://github.com/AppStoreFoundation/asf-contracts/wiki/AddressProxy-contract)
