@@ -1,10 +1,16 @@
 ### Features
 <dl>
-  <dt>Add a new campaign to the storage</dt>
-  <dd>Create or update a campaign</dd>
+  <dt>New campaign</dt>
+  <dd>Create a campaign</dd>
 
   <dt>Get campaign</dt>
   <dd>Get the campaign by id</dd>
+
+  <dt>Cancel campaign</dt>
+  <dd>Cancel a campaign by id</dd>
+
+  <dt>Register Prof of attention</dt>
+  <dd>Register the user proof of attention</dd>
 </dl>
 
 ### How to test
@@ -12,19 +18,4 @@
 
 ### How to add a new campaign to the storage
 
-1. Call the method setCampaign.
-2. Call the method setCampaignFilters.
-
-If you want to add another advertisement address to the Advertisement you can follow these steps:
- 
-1. Edit the .env file to add the new advertisement address
-2. Use the the command for the following networks:  
-    A. Development network  
-       _npm run storage_
-
-    B. Ropsten network  
-       _npm run storage:ropstem_
-
-    C. Mainnet network  
-       _npm run storage:main_
-
+1. Call the createCampaign.
