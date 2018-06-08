@@ -25,5 +25,5 @@
 1. Call the method  cancelCampaign. You need Gas to run this command.
 
 ### How to register a proof of attention
-k
+
 1. Call the method  RegisterPoA. You need Gas to run this command.
