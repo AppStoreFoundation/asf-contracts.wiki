@@ -16,6 +16,14 @@
 ### How to test
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
 
-### How to add a new campaign to the storage
+### How to create a campaign
 
-1. Call the createCampaign.
+1. Call the method createCampaign. You need Gas and AppCoins to run this command.
+
+### How to cancel a campaign
+
+1. Call the method  cancelCampaign. You need Gas to run this command.
+
+### How to register a proof of attention
+k
+1. Call the method  RegisterPoA. You need Gas to run this command.
