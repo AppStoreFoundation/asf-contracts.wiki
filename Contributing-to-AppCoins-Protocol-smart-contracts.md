@@ -155,7 +155,7 @@ The rest of the commit message is then used for this.
 
 ### Type
 
-We are using [semantic-release](https://github.com/semantic-release/semantic-release) to keep track of smart-contract versions and issue automatic release notes on each release. Thus commit messages should include notes written according with their importance over the project:
+We are using [semantic versioning](https://semver.org/) as well as [semantic-release](https://github.com/semantic-release/semantic-release) to keep track of smart-contract versions and issue automatic release notes on each release. Thus, commit messages should include notes written according with their importance over the project:
 
 | Commit message                                                                                                                                                                                   | Release type               |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|
