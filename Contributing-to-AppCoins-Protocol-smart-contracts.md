@@ -131,7 +131,7 @@ The commit message template used for this project is based on [Angular.js commit
 <BLANK LINE>
 <footer>
 ```
-The **header** is mandatory as well as the **scope**. In this project, **scope** should refer to the smart-contract name or the flow to which the changes were made. E.g. Splitting contract logic of Advertisement flow into two separate contracts for scalability and flexibility should refer to Advertisement scope or to the new contract's names.
+The **header** is mandatory as well as the **scope**. In this project, **scope** should refer to the smart contract name or the flow to which the changes were made. E.g. Splitting contract logic of Advertisement flow into two separate contracts for scalability and flexibility should refer to Advertisement scope or to the new contract's names.
 
 You can use `*` when the change affects more than a single scope.
 
@@ -155,7 +155,7 @@ The rest of the commit message is then used for this.
 
 ### Type
 
-We are using [semantic versioning](https://semver.org/) as well as [semantic-release](https://github.com/semantic-release/semantic-release) to keep track of smart-contract versions and issue automatic release notes on each release. Thus, commit messages should include notes written according with their importance over the project:
+We are using [semantic versioning](https://semver.org/) as well as [semantic-release](https://github.com/semantic-release/semantic-release) to keep track of smart contract versions and issue automatic release notes on each release. Thus, commit messages should include notes written according with their importance over the project:
 
 | Commit message                                                                                                                                                                                   | Release type               |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|
