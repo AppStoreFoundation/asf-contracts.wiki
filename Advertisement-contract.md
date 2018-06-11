@@ -9,7 +9,7 @@
   <dt>Cancel campaign</dt>
   <dd>Cancel a campaign by id</dd>
 
-  <dt>Register Prof of attention</dt>
+  <dt>Register Proof of attention</dt>
   <dd>Register the user proof of attention</dd>
 </dl>
 
