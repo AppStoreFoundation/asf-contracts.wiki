@@ -1,8 +1,20 @@
+# Index
+
+* [Development Setup](#setup)
+* [Running Tests](#tests)
+* [Using the issue tracker](#using-the-issue-tracker)
+* [Bug reports](#bug-reports)
+* [Feature requests](#feature-requests)
+* [Pull requests](#pull-requests)
+* [Collaborating guidelines](#collaborating-guidelines)
+  * [Commit message conventions](#Commit-message-conventions)
+
+
 Please take a moment to review this document in order to make the contribution process easy and effective for everyone involved.
 
 Following these guidelines helps to communicate that you respect the time of the developers managing and developing this open source project. In return, they should reciprocate that respect in addressing your issue or assessing patches and features.
 
-## Using the issue tracker
+## Using the issue trackerIssue tracker
 
 The [issue tracker](https://github.com/AppStoreFoundation/asf-contracts/issues) is
 the preferred channel for [bug reports](#bugs), [features requests](#features)
@@ -122,7 +134,7 @@ There are few basic rules to ensure high quality of the boilerplate:
  - Before merging, a PR requires at least two approvals from the collaborators unless it's an architectural change, a large feature, etc. If it is, then at least 50% of the core team have to agree to merge it, with every team member having a full veto right. (i.e. every single one can block any PR)
  - A PR should remain open for at least one day before merging (does not apply for trivial contributions like fixing a typo). This way everyone has enough time to look into it.
 
-# Commit message conventions
+## Commit message conventions
 The commit message template used for this project is based on [Angular.js commit guidelines](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines). Each commit message consist of a **header**, a **body** and a **footer**. 
 ```
 <type>(<scope>): <subject>
