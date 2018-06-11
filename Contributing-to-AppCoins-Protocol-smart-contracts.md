@@ -1,7 +1,7 @@
 # Index
 
-* [Development Setup](#setup)
-* [Running Tests](#tests)
+* [Development Setup](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#getting-started)
+* [Running Tests](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
 * [Using the issue tracker](#using-the-issue-tracker)
 * [Bug reports](#bug-reports)
 * [Feature requests](#feature-requests)
