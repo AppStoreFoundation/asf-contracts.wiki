@@ -122,5 +122,46 @@ There are few basic rules to ensure high quality of the boilerplate:
  - Before merging, a PR requires at least two approvals from the collaborators unless it's an architectural change, a large feature, etc. If it is, then at least 50% of the core team have to agree to merge it, with every team member having a full veto right. (i.e. every single one can block any PR)
  - A PR should remain open for at least one day before merging (does not apply for trivial contributions like fixing a typo). This way everyone has enough time to look into it.
 
+# Commit message conventions
+The commit message template used for this project is based on [Angular.js commit guidelines](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines). Each commit message consist of a **header**, a **body** and a **footer**. 
+```
+<type>(<scope>): <subject>
+<BLANK LINE>
+<body>
+<BLANK LINE>
+<footer>
+```
+The **header** is mandatory as well as the **scope**. In this project, **scope** should refer to the smart-contract name or the flow to which the changes were made. E.g. Splitting contract logic of Advertisement flow into two separate contracts for scalability and flexibility should refer to Advertisement scope or to the new contract's names.
+
+You can use `*` when the change affects more than a single scope.
+
+### Subject
+The subject contains succinct description of the change:
+
+* use the imperative, present tense: "change" not "changed" nor "changes"
+* don't capitalize first letter
+* no dot (.) at the end
+
+### Body
+Just as in the **subject**, use the imperative, present tense: "change" not "changed" nor "changes".
+The body should include the motivation for the change and contrast this with previous behavior.
+
+### Footer
+The footer should contain any information about **Breaking Changes** and is also the place to
+[reference GitHub issues that this commit closes][closing-issues].
+
+**Breaking Changes** should start with the word `BREAKING CHANGE:` with a space or two newlines.
+The rest of the commit message is then used for this.
+
+### Type
+
+We are using [semantic-release](https://github.com/semantic-release/semantic-release) to keep track of smart-contract versions and issue automatic release notes on each release. Thus commit messages should include notes written according with their importance over the project:
+
+| Commit message                                                                                                                                                                                   | Release type               |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|
+| `fix(<contract-name>): stop graphite breaking when too much pressure applied`                                                                                                                             | Patch Release              |
+| `feat(<contract-name>): add 'graphiteWidth' option`                                                                                                                                                       | ~~Minor~~ Feature Release  |
+| `perf(<contract-name>): remove graphiteWidth option`<br><br>`BREAKING CHANGE: The graphiteWidth option has been removed.`<br>`The default graphite width of 10mm is always used for performance reasons.` | ~~Major~~ Breaking Release |
+
 
 You are always welcome to discuss and propose improvements to this guideline.
