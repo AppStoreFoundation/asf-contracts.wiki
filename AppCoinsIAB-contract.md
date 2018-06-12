@@ -1,6 +1,6 @@
 ### Features
 <dl>
-  <dt>Buy appcois</dt>
+  <dt>Buy appcoins</dt>
   <dd>Purchase appcoins</dd>
 </dl>
 
