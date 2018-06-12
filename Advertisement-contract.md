@@ -27,3 +27,11 @@
 ### How to register a proof of attention
 
 1. Call the method  RegisterPoA. You need Gas to run this command.
+
+As attention is given by a user to a campaign's app, a proof-of-attention is submitted to the blockchain. If the proof-of-attention is legitimate and the user didn't submit a proof-of-attention for the same app already, he gets rewarded with AppCoins, as well as the AppStore and the OEM associated with the campaign.
+
+A proof-of-attention is composed by a pair (timestamp, nonce). The timestamp is given by the AppCoins SDK when a proof-of-attention nonce is calculated. Each timestamp should also be spaced 10 seconds from each other until 12 (timestamp, nonce) are calculated. A nonce is a number calculated so that the sha256 of the proof-of-attention submission begins with a predetermined number of zeros (currently 4). 
+
+A proof-of-attention is submited to the blockchain though registerPoA function of the Advertisement contract, following the flow represented on the diagram:
+
+![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/asf-contracts/imgs/RegisterPoAAsIs.png) 
