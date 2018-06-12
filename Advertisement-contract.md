@@ -32,7 +32,7 @@ As attention is given by a user to a campaign's app, a proof-of-attention is sub
 
 A proof-of-attention is composed by a pair (timestamp, nonce). The timestamp is given by the AppCoins SDK when a proof-of-attention nonce is calculated. Each timestamp should also be spaced 10 seconds from each other until 12 (timestamp, nonce) are calculated. A nonce is a number calculated so that the sha256 of the proof-of-attention submission begins with a predetermined number of zeros (currently 4). The algorithm used for nonce verification:
 
-`
+```
 byteArray = packageName
 for timestamp in timestampList:
    byteArray += timestamp
@@ -46,7 +46,7 @@ if finalHash starts with 4 leading zeros:
   return valid
 else:
   return invalid
-`
+```
 
 A proof-of-attention is submited to the blockchain though registerPoA function of the Advertisement contract, following the flow represented on the diagram:
 
