@@ -20,9 +20,25 @@
 
 1. Call the method createCampaign. You need Gas and AppCoins to run this command.
 
+To create a campaign for a certain app, a developer first need to allow the Advertisement contract to transfer the budget of the campaign to the Advertisement contract. After this step, calling the function createCampaign with following arguments:
+
+| Name | Description |
+|---|---|
+| packageName  |  Package name of the app promoted in the campaign  |
+| countries  | List of countries on which the campaign can be converted |
+| vercodes  | List of version codes of the app allowing campaign conversion  |
+| price | Amount of AppCoins the developer will be paying per installation  |
+| budget | Total budget of AppCoins the developer will spend on the campaign |
+| startDate | Date for the beginning of the campaign |
+| endDate | Date for the termination of the campaign |
+
+It's worth noting that a campaign is cancelled if the developer cancels the campaign, the campaign reaches the date of campaign termination or the budget reaches a level bellow the price paid per installation. Once a campaign is created, a smart contract event is broadcast containing a campaign identifier (bid).
+
 ### How to cancel a campaign
 
 1. Call the method  cancelCampaign. You need Gas to run this command.
+
+At any time, a developer can cancel a campaign and the remaining funds will return to his account. For that to happen the campaign owner just needs to call cancellCampaign with the bid of the campaign he wishes to cancel.
 
 ### How to register a proof of attention
 
@@ -36,12 +52,16 @@ A proof-of-attention is composed by a pair (timestamp, nonce). The timestamp is 
 byteArray = packageName
 for timestamp in timestampList:
    byteArray += timestamp
+
 firstHash = sha256(byteArray)
+
 byteArray2 = [] 
 for nonce in nonceList:
    byteArray2 += nonce
 byteArray2 += firstHash
+
 finalHash = sha256(byteArray2)
+
 if finalHash starts with 4 leading zeros:
   return valid
 else:
