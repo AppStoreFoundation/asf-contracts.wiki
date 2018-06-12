@@ -40,6 +40,19 @@ It's worth noting that a campaign is cancelled if the developer cancels the camp
 
 At any time, a developer can cancel a campaign and the remaining funds will return to his account. For that to happen the campaign owner just needs to call cancellCampaign with the bid of the campaign he wishes to cancel.
 
+### How to get campaign details
+To get campaign details you can call the method getBidIdList, retrieving the list of bids of the campaigns avaliable.
+Later it's possible to get campaign details based on a bid by calling several methods:
+ - getCampaignValidity
+ - getPackageNameOfCampaign
+ - getCountriesOfCampaign
+ - getVercodesOfCampaign
+ - getPriceOfCampaign
+ - getStartDateOfCampaign
+ - getEndDateOfCampaign
+ - getBudgetOfCampaign
+ - getOwnerOfCampaign
+
 ### How to register a proof of attention
 
 1. Call the method  RegisterPoA. You need Gas to run this command.
