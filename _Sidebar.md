@@ -13,7 +13,7 @@
 * [Test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
 * [Contributing](https://github.com/AppStoreFoundation/asf-contracts/wiki/Contributing-to-AppCoins-Protocol-smart-contracts)
 * [Commit message conventions](https://github.com/AppStoreFoundation/asf-contracts/wiki/Contributing-to-AppCoins-Protocol-smart-contracts#commit-message-conventions)
-
+* [Upgrading advertisement contracts](https://github.com/AppStoreFoundation/asf-contracts/wiki/Upgrading-advertisement-contracts)
 
 **Other**
 
