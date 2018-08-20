@@ -20,3 +20,10 @@ Contracts' owner needs to perform the following calls in this exact order:
 2. Call `upgradeStorage` function of Advertisement contract with the new Advertisement Storage contract address
 
 ### Upgrading Advertisement Finance Contract
+Contracts' owner needs to perform the following calls in this exact order:
+
+1. Deploy new Advertisement Finance contract
+2. Call `setAdsContractAddress` on the new Advertisement Finance contract with the current Advertisement contract address
+3. Call `upgradeFinance` on the current Advertisement contract
+
+This operation will preserve all campaigns stored in Storage and Finance contracts.
