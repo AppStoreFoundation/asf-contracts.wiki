@@ -9,6 +9,15 @@ Considering Advertisement Storage and Advertisement Finance contracts don't need
 
 This operation will preserve all campaigns stored in Storage and Finance contracts.
 
+### Upgrading Advertisement Finance Contract
+Contracts' owner needs to perform the following calls in this exact order:
+
+1. Deploy new Advertisement Finance contract
+2. Call `setAdsContractAddress` on the new Advertisement Finance contract with the current Advertisement contract address
+3. Call `upgradeFinance` on the current Advertisement contract
+
+This operation will preserve all campaigns stored in Storage and Finance contracts.
+
 ### Upgrading Advertisement Storage Contract
 
 **This operation will cancel all campaigns stored in the smart contracts.**
@@ -18,12 +27,3 @@ Contracts' owner needs to perform the following calls in this exact order:
 1. Deploy Advertisement Storage contract
 2. Call `setAllowedAddresses` function of the new Advertisement Storage contract with the Advertisement contract address
 2. Call `upgradeStorage` function of Advertisement contract with the new Advertisement Storage contract address
-
-### Upgrading Advertisement Finance Contract
-Contracts' owner needs to perform the following calls in this exact order:
-
-1. Deploy new Advertisement Finance contract
-2. Call `setAdsContractAddress` on the new Advertisement Finance contract with the current Advertisement contract address
-3. Call `upgradeFinance` on the current Advertisement contract
-
-This operation will preserve all campaigns stored in Storage and Finance contracts.
