@@ -11,11 +11,11 @@
 
 Advertisement contract is responsible for maintaining campaigns for user acquisition. 
 
-As requirement for maintaining this contract and updating it's underlying functionalities, such as fixing a security vulnerability, Advertisement contract needs to be upgradable. Thus, Advertisement contract tries to separate contract logic from storage. To separate logic from contract storage, Advertisement Storage contract was created with the intent of managing every data stored and required by Advertisement contract.
+As requirement for maintaining this contract and updating it's underlying functionalities, such as fixing a security vulnerability, Advertisement contract needs to be upgradable. Thus, Advertisement contract tries to separate contract logic from storage. To separate logic from contract storage, [Advertisement Storage](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract) contract was created with the intent of managing every data stored and required by Advertisement contract.
 
-Advertisement contract is also responsible for managing all AppCoins deposited by developers with intent of running user acquisition campaigns. Following the same line of thought, financial operations are also separate from Advertisement contract logic. Advertisement Finance contract is solely responsible for storing AppCoins deposited for user aquisition campaigns.
+Advertisement contract is also responsible for managing all AppCoins deposited by developers with intent of running user acquisition campaigns. Following the same line of thought, financial operations are also separate from Advertisement contract logic. [Advertisement Finance](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementFinance-contract) contract is solely responsible for storing AppCoins deposited for user acquisition campaigns.
 
-Both Advertisement Storage and Advertisement Finance contracts have functions, modifying contract state, restricted to Advertisement contract address, ensuring only Advertisement contract is able to issue state changes. Using the described architecture, considering an upgrade of Advertisement contract logic, it is possible to maintain user acquisition campaigns which were active before the Advertisement contract upgrade. 
+Both [Advertisement Storage](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract) and [Advertisement Finance](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementFinance-contract) contracts have functions, modifying contract state, restricted to Advertisement contract address, ensuring only Advertisement contract is able to issue state changes. Using the described architecture, considering an upgrade of Advertisement contract logic, it is possible to maintain user acquisition campaigns which were active before the Advertisement contract upgrade. 
 
 ### How to create a campaign
 
