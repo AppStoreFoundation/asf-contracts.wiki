@@ -15,9 +15,11 @@ This method is usually called using the Android wallet. Once an application inte
 
 | Name | Description |
 |---|---|
-| amount | value in AppCoins of the item bought |
 | sku | item id |
+| packagename | Campaign's package name |
+| amount | value in AppCoins of the item bought |
 | appCAddr | AppCoins contract address  |
 | dev | developer's wallet address |
 | appstore | appstore's wallet address |
 | oem | oem's wallet address |
+| countryCode | country code (hexa) |
