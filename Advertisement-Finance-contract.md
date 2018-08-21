@@ -1,5 +1,5 @@
 ### Features
-* Set the Advertisement Storage contract address
+* [Set the Advertisement Storage contract address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#set-the-advertisement-storage-contract-address)
 * Set the main Advertisement contract address
 * Increase developer's balance
 * Pay to specific address
