@@ -1,6 +1,6 @@
 ### Features
 * [Set Advertisement Storage contract address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#set-advertisement-storage-contract-address)
-* Set the main Advertisement contract address
+* Set main Advertisement contract address
 * Increase developer's balance
 * Pay to specific address
 * Withdraw a certain amount back to a developer's address
@@ -15,4 +15,10 @@ Advertisement Finance contract main function is to work as an upgradable deposit
 As a fail-safe mechanism for contract upgrades, Advertisement Storage contract address must be registered to Advertisement Finance contract. This mechanism enables Fincance contract to check that a newer Advertisement contract is using the same Storage contract as earlier defined. Thus, trying to ensure the balance of Advertisement Finance contract remains consistent with the campaigns stored in Advertisement Storage contract.
 
 To set an Advertisement Storage contract, it is required to call `setAdsStorageAddress` function on Advertisement Finance contract, with the correct Advertisement Storage contract address. **This function can only be performed by the contract owner or by the main Advertisement Contract. This function also resets Advertisement Finance contract, thus returns remaining funds on Advertisment Finance contract to its owners.**
+
+### Set main Advertisement contract address
+
+### Increase developer's balance
+
+
 
