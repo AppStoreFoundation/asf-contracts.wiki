@@ -25,5 +25,9 @@ After the new Advertisement contract is deployed, the Advertisement Finance cont
 
 ### Increase developer's balance
 
+### Pay to specific address
 
+### Withdraw 
+
+### Reset contract
 
