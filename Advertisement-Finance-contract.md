@@ -47,7 +47,7 @@ When cancelling a campaign or in a event that a certain amount of AppCoins needs
 
 ### Reset contract
 
-When calling `setAdsStorageAddress` function to upgrade the storage contract or when the Advertisement contract updates the Advertisement Storage used to store campaings, the function `reset` is called in Advertisement Finance contract. This function resets the Advertisement Finance contract, thus every AppCoin deposited on the Advertisement Finance contract returns to the developers who deposited the coins for user aquisition campaigns. This function sets the contract's state to its initial state.
+When calling `setAdsStorageAddress` function to upgrade the storage contract or when the Advertisement contract updates the Advertisement Storage used to store campaings, the function `reset` is called in Advertisement Finance contract. The `reset` function resets the Advertisement Finance contract, thus every AppCoin deposited on the Advertisement Finance contract returns to the developers who deposited the coins for user aquisition campaigns. This function sets the contract's state to its initial state.
 
 **This function can only be performed by the contract owner or by the main Advertisement Contract.**
 
