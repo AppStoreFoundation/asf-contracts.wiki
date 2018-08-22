@@ -1,10 +1,10 @@
 ### Features
 * [Set Advertisement Storage contract address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#set-advertisement-storage-contract-address)
-* Set main Advertisement contract address
-* Increase developer's balance
-* Pay to specific address
-* Withdraw a certain amount back to a developer's address
-* Reset contract
+* [Set main Advertisement contract address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#set-main-advertisement-contract-address)
+* [Increase developer's balance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#increase-developers-balance)
+* [Pay to specific address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#pay-to-specific-address)
+* [Withdraw](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#withdraw) 
+* [Reset contract](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#reset-contract)
 
 ### Functionality
 Advertisement Finance contract is part of Advertisement contract, as explain in the Contract Architecture section of Advertisement contract. Most of the operations available in this contract are performed by a defined authorised address which will be the Advertisement contract in most cases, although some operations can also be performed by the Advertisement Finance contract owner. 
