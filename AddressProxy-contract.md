@@ -83,13 +83,15 @@ contractAddressProxy.methods.getContractAddressById(web3.utils.fromAscii('appcoi
 As of today the available contract addresses  are:
 
 1. mainnet
-* advertisement
 * appcoins
 * appcoinsiab
+* advertisement
 
 2. ropsten
-* advertisement
 * appcoins
 * appcoinsiab
+* advertisement
+* advertisementFinance
+* advertisementStorage
 
 
