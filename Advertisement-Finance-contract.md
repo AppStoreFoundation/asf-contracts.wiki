@@ -41,5 +41,13 @@ On the event of a user installing an app registered in a user acquisition campai
 
 ### Withdraw 
 
+When cancelling a campaign or in a event that a certain amount of AppCoins needs to be return to a developer it is required to call `withdraw` function for this to happen. The `withdraw` function requires the developer's address and the value of AppCoins to be returned to the developer. 
+
+**This function can only be performed by the contract owner or by the main Advertisement Contract.**
+
 ### Reset contract
+
+When calling `setAdsStorageAddress` function to upgrade the storage contract or when the Advertisement contract updates the Advertisement Storage used to store campaings, the function `reset` is called in Advertisement Finance contract. This function resets the Advertisement Finance contract, thus every AppCoin deposited on the Advertisement Finance contract returns to the developers who deposited the coins for user aquisition campaigns. This function sets the contract's state to its initial state.
+
+**This function can only be performed by the contract owner or by the main Advertisement Contract.**
 
