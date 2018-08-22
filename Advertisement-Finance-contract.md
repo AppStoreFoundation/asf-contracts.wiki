@@ -18,6 +18,11 @@ To set an Advertisement Storage contract, it is required to call `setAdsStorageA
 
 ### Set main Advertisement contract address
 
+When it is necessary to upgrade Advertisement contract, the contract owner just needs to be sure the new Advertisement contract implements `getAdvertisementStorageAddress` function. This function will return the Advertisement Storage contract address in use by the new Advertisement contract and **is mandatory for the upgrade to work**.
+
+After the new Advertisement contract is deployed, the Advertisement Finance contract owner just needs to call `setAdsContractAddress` function on Advertisement Finance contract, with the new Advertisement contract address. This function will verify if the new Advertisement contract is using the same Advertisement Storage contract address earlier registered on the Advertisement Finance contract. **In case of Advertisement Storage address mismatch this function will be reverted and the upgrade will not be made.**
+
+
 ### Increase developer's balance
 
 
