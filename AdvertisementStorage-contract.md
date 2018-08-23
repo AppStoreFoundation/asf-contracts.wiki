@@ -1,13 +1,9 @@
 ### Features
-* Creating a campaign
-* Updating a campaign information
-<dl>
-  <dt>Add a new campaign to the storage</dt>
-  <dd>Create or update a campaign</dd>
-
-  <dt>Get campaign</dt>
-  <dd>Get the campaign by id</dd>
-</dl>
+* [Creating a campaign](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#create-a-campaign)
+* [Updating a campaign information](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#updating-a-campaign-information)
+* [Reading a campaign information](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#reading-a-campaign-information)
+* [How to test](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#how-to-test)
+* [How to add a new advertisement address to Advertisement contract](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#how-to-add-a-new-advertisement-address-to-advertisement-contract)
 
 ### Functionality 
 
@@ -33,15 +29,22 @@ The second method used to update a campaign is specific to each information fiel
 * `setCampaignValidById`
 * `setCampaignOwnerById`
 
+Each of those functions emit a `CampaignUpdated` event. This event will include every information stored by the contract regarding the specific campaign which was updated.
+
 ### Reading campaign informations
+In order to read camapaign information it is necessary to provide the `bidId` of the corresponding campaign. To read campaign information it is not necessary to have special permissions, anyone can read this information. The list of functions available is as following:
+* `getCampaignPriceById`
+* `getCampaignBudgetById`
+* `getCampaignStartDateById`
+* `getCampaignEndDateById`
+* `getCampaignValidById`
+* `getCampaignOwnerById`
+
 
 ### How to test
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
 
-### How to add a new campaign to the storage
-
-1. Call the method setCampaign.
-2. Call the method setCampaignFilters.
+### How to add a new advertisement address to Advertisement contract
 
 If you want to add another advertisement address to the Advertisement you can follow these steps:
  
