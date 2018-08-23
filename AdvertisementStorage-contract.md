@@ -1,7 +1,7 @@
 ### Features
 * [Creating a campaign](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#creating-a-campaign)
 * [Updating a campaign information](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#updating-a-campaign-information)
-* [Reading a campaign information](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#reading-a-campaign-information)
+* [Reading campaign informations](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#reading-campaign-informations)
 * [How to test](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#how-to-test)
 * [How to add a new advertisement address to Advertisement contract](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#how-to-add-a-new-advertisement-address-to-advertisement-contract)
 
