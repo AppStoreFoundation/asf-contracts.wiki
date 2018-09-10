@@ -55,7 +55,8 @@ The encoding algorithm is presented, in a python script, as:
     print(int(array_1, 2), int(array_2, 2), int(array_3, 2))
 
 Output:
-   (0, 11418003319719161988527949411570836724227506176, 178405961588244985132285746181186892047843328)
+   (0, 11418003319719161988527949411570836724227506176, 
+178405961588244985132285746181186892047843328)
 ```   
 
 It's worth noting that a campaign is cancelled if the developer cancels the campaign, the campaign reaches the date of campaign termination or the budget reaches a level bellow the price paid per installation. Once a campaign is created, a smart contract event is broadcast containing a campaign identifier (bid).
