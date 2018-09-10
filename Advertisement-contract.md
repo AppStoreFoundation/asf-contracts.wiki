@@ -59,7 +59,7 @@ Output:
 178405961588244985132285746181186892047843328)
 ```   
 
-It's worth noting that a campaign is cancelled if the developer cancels the campaign, the campaign reaches the date of campaign termination or the budget reaches a level bellow the price paid per installation. Once a campaign is created, a smart contract event is broadcast containing a campaign identifier (bid).
+It's worth noting that a campaign is cancelled if the developer cancels the campaign, the campaign reaches the date of campaign termination or the budget reaches a level bellow the price paid per installation. Once a campaign is created, a smart contract event named `CampaignInformation` is broadcast containing a campaign identifier (bid), the campaign owner, package name of the application, encoded country list and version codes.
 
 ### How to cancel a campaign
 
@@ -112,5 +112,6 @@ A proof-of-attention is submited to the blockchain though registerPoA function o
 
 ![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/asf-contracts/imgs/RegisterPoAAsIs.png) 
 
+Once a proof-of-attention is successfully submitted, a `PoARegistered` event is broadcast in the blockchain, containing the bid id of the campaign, the package name, timestamp list and nonce list (as part of the proof-of-attention), wallet name which submitted the proof and the country code from which the proof was submitted.
 ### How to test
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
