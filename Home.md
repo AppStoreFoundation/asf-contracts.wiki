@@ -3,7 +3,7 @@
 
 ## Main Contracts
 * Address Proxy contract: [AddressProxy](https://github.com/AppStoreFoundation/asf-contracts/wiki/AddressProxy-contract)
-* Advertisement contract: [Advertisement](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract)
+* Advertisement contract: https://github.com/AppStoreFoundation/asf-contracts/blob/master/contracts/Advertisement.sol [more information about Advertisement](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract)
 * Advertisement Storage contract: [AdvertisementStorage](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract)
 * Advertisement Finance contract: [AdvertisementFinance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract)
 * AppCoinsIAB contract: [AppCoinsIAB](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsIAB-contract)
