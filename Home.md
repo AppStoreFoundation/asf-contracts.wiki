@@ -1,1 +1,1 @@
-### Welocome to the AppCoins Wiki!
+# Welocome to the AppCoins Wiki!
