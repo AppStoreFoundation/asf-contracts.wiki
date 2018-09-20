@@ -1,4 +1,4 @@
-#Welocome to the AppCoins Wiki!
+# Welocome to the AppCoins Wiki!
 **the first blockchain-based cryptocurrency for App Stores.**
 
 ## Community and support
