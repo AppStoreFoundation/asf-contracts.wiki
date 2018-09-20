@@ -2,7 +2,11 @@
 **The first blockchain-based cryptocurrency for App Stores.**
 
 ## Main Contracts
-*
+* Address Proxy contract: [AddressProxy](https://github.com/AppStoreFoundation/asf-contracts/wiki/AddressProxy-contract)
+* Advertisement contract: [Advertisement](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract)
+* Advertisement Storage contract: [AdvertisementStorage](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract)
+* Advertisement Finance contract: [AdvertisementFinance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract)
+* AppCoinsIAB contract: [AppCoinsIAB](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsIAB-contract)
 
 ## Community and support
 **AppCoins on social media**
