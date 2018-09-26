@@ -32,7 +32,7 @@ This method is usually called by the store. It allocates AppCoins funds of multi
 
 #### Call the method releaseFunds. You need Gas to run this command.
 
-This method is usually called by the store. If the release time has expired, it will release the funds to a wallet.
+This method is usually called by the store. If the release time has expired, it will release the funds to a address.
 
 | Name | Description |
 |---|---|
