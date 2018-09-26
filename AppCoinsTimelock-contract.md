@@ -27,3 +27,13 @@ This method is usually called by the store. It allocates AppCoins funds of multi
 | addresses | array of addresses that will have its funds allocated   |
 | amounts | array of amounta to be allocated |
 
+### How to Allocate funds
+
+1.a. Call the method allocateFunds. You need Gas to run this command.
+
+This method is usually called by the store. It allocates AppCoins funds of an address until the release time expires.
+
+| Name | Description |
+|---|---|
+| address | address of the user that will have its funds allocated   |
+| amount | amount to be allocated |
