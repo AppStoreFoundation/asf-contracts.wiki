@@ -7,7 +7,7 @@
 * Advertisement Storage contract: [AdvertisementStorage](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract)
 * Advertisement Finance contract: [AdvertisementFinance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract)
 * AppCoinsIAB contract: [AppCoinsIAB](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsIAB-contract)
-* AppCoinsTimelock contract: [AppCoinsIAB](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsTimelock-contract)
+* AppCoinsTimelock contract: [AppCoinsTimelock](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsTimelock-contract)
 
 ## Community and support
 **AppCoins on social media**
