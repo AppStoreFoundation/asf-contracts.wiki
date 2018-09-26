@@ -9,7 +9,8 @@
 
 ### How to Allocate funds
 
-1.a. Call the method allocateFunds. You need Gas to run this command.
+1.
+a.  Call the method allocateFunds. You need Gas to run this command.
 
 This method is usually called by the store. It allocates AppCoins funds of an address until the release time expires.
 
@@ -18,7 +19,7 @@ This method is usually called by the store. It allocates AppCoins funds of an ad
 | address | address of the user that will have its funds allocated   |
 | amount | amount to be allocated |
 
-1.b. Call the method allocateFundsBulk. You need Gas to run this command.
+b. Call the method allocateFundsBulk. You need Gas to run this command.
 
 This method is usually called by the store. It allocates AppCoins funds of multiple addresses until the release time expires.
 
