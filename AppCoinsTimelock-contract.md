@@ -18,8 +18,7 @@ This method is usually called by the store. It allocates AppCoins funds of an ad
 | address | address of the user that will have its funds allocated   |
 | amount | amount to be allocated |
 
-  
-
+</br>
 
 2. Call the method allocateFundsBulk. You need Gas to run this command. 
 
