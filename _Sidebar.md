@@ -19,5 +19,5 @@
 **Other**
 
 * [FAQ](https://github.com/AppStoreFoundation/asf-contracts/wiki/FAQ)
-* test
+* Faq
   * tes
