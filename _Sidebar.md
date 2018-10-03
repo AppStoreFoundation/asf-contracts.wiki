@@ -20,4 +20,4 @@
 
 * [FAQ](https://github.com/AppStoreFoundation/asf-contracts/wiki/FAQ)
 * test
-* * tes
+  * tes
