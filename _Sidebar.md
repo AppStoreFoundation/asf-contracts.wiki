@@ -20,4 +20,4 @@
 
 * [FAQ](https://github.com/AppStoreFoundation/asf-contracts/wiki/FAQ)
 * Faq
-  * tes
+  * What is an AppCoin Token?
