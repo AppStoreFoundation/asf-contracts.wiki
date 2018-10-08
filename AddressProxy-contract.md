@@ -96,4 +96,7 @@ As of today the available contract addresses  are:
 * advertisementFinance
 * advertisementStorage
 * appcoinstimelock
+* extendedAdvertisement
+* extendedAdvertisementFinance
+* extendedAdvertisementStorage
 
