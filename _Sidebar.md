@@ -7,7 +7,7 @@
 * [AppCoinsIAB](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsIAB-contract)
 * [AppCoinsTimelock](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsTimelock-contract)
 
-** Extended Contracts **
+**Extended Contracts**
 * [Advertisement](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract)
 * [ExtendedAdvertisementStorage](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-Storage-contract)
 * [ExtendedAdvertisementFinance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-Finance-contract)
