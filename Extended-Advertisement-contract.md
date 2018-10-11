@@ -46,11 +46,21 @@ Furthermore, as extended user acquisition campaigns store an additional argument
 
 As Extended Advertisement contract stores PoA rewards until the address registering them decides to withdraw the rewards, an additional function to provided de current balance of rewards a certain address can withdraw is provided by `getBalance` function. This function can only be called by white listed addresses.
 ### Register a proof of attention
-**TODO**
+
+The registration of proofs of attention to the blockchian is done through a whitelisted party, responsible for validating a proof of attention, as presented in [User Aquisition Extended protocol](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Extended). 
+
+![](https://raw.githubusercontent.com/wiki/AppStoreFoundation/asf-contracts/imgs/RegisterPoAExtended.png)
+
+Once a proof of attention is computed, the proof is sent to a signing service defined during campaign creation. The signing service is a trusted third-party registered in the Extended Advertisement contract. The signing service is responsible for validating and siging the submitted PoA. Once a defined amount of proofs for a certain campaign are received, the service calls `bulkRegisterPoA` function of the Extended Advertisement Contract.
+The `bulkRegisterPoA` can only be called by white listed addresses and expects as an argument, the campaign id, the root hash of every PoA registered that campaign, the root hash signed by the signing service and the number of new hashes added since the last submission.
+Finally, the Extended Advertisement Contract updates the balance of the signing service on the Extended Finance Contract and emits a `BulkPoARegistered` event with the information received as argument from  `bulkRegisterPoA` function call.
+
 ### How to withdraw rewards
 Only white listed addresses are able to withdraw previously registered rewards. As presented in [User aquisition extended](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Extended), only white listed addresses are able to register a PoA. Furthermore, using Extended Advertisement contract, each time a PoA is registered, the corresponding Appcoins are internally transfered to the address registering them. 
 
-At some point the entity registering PoAs can withdraw it's funds by calling `withdraw` function. Once this function is called, all rewards balance retain for the address calling the function is transfered to the address and the balance within Extende Advertisement contract is reset to 0. 
+At some point the entity registering PoAs can withdraw it's funds by calling `withdraw` function. Once this function is called, all rewards balance retain for the address calling the function is transfered to the address and the balance within Extended Advertisement contract is reset to 0. 
+
+![](https://raw.githubusercontent.com/wiki/AppStoreFoundation/asf-contracts/imgs/Withdraw.png)
 
 ### How to test
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
