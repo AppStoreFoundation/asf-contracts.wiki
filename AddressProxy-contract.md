@@ -86,6 +86,8 @@ As of today the available contract addresses  are:
 * appcoins
 * appcoinsiab
 * advertisement
+* advertisementFinance
+* advertisementStorage
 
 2. ropsten
 * appcoins
@@ -93,5 +95,8 @@ As of today the available contract addresses  are:
 * advertisement
 * advertisementFinance
 * advertisementStorage
-
+* appcoinstimelock
+* extendedAdvertisement
+* extendedAdvertisementFinance
+* extendedAdvertisementStorage
 

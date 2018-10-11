@@ -21,7 +21,7 @@ Both [Advertisement Storage](https://github.com/AppStoreFoundation/asf-contracts
 
 1. Call the method `createCampaign`. You need Gas and AppCoins to run this command.
 
-To create a campaign for a certain app, a developer first need to allow the Advertisement contract to transfer the budget of the campaign to the Advertisement contract. After this step, calling the function `createCampaign` with following arguments:
+To create a campaign for a certain app, a developer first need to allow the Advertisement contract to transfer the budget of the campaign to the Advertisement contract (`approve` function). After this step, calling the function `createCampaign` with following arguments:
 
 | Name | Description |
 |---|---|
@@ -33,7 +33,33 @@ To create a campaign for a certain app, a developer first need to allow the Adve
 | startDate | Date for the beginning of the campaign |
 | endDate | Date for the termination of the campaign |
 
-It's worth noting that a campaign is cancelled if the developer cancels the campaign, the campaign reaches the date of campaign termination or the budget reaches a level bellow the price paid per installation. Once a campaign is created, a smart contract event is broadcast containing a campaign identifier (bid).
+#### Country list encoding
+In order to save gas, countries are passed to the `createCampaign` function, encoded as a list of three 256 bit unsigned integers. The idea behind the encoding relies on the fact that countries are encoded as 2 char country codes (ISO 3166-1 alpha-2) and this encoding can be represented in bits. So that, a campaign with country code "AA", if it existed, should have the 1st bit of the first 256 bit unsigned integer with the value of 1. A country code "AB", if it existed, should be represented in the 2nd bit of the first 256 bit unsigned integer with the value of 1.
+When the country code is encoded as the 256th bit or until the 511th bit, it should be included in the second 256 bit unsigned integer. Beyond the 512th bit, the country code should be encoded in the third 256 bit unsigned integer.
+The encoding algorithm is presented, in a python script, as:
+
+```python
+    codeList = ["PT","PA","FR"]
+    array = ['0'] * 256 * 3
+            
+    for country in codeList:
+        pos = (ord(country[0])-65)*26+ord(country[1])-65
+        array[pos]='1'
+        
+    array = array[::-1]
+
+    array_1 = ''.join(array[0:256])
+    array_2 = ''.join(array[256:512])
+    array_3 = ''.join(array[512:])
+
+    print(int(array_1, 2), int(array_2, 2), int(array_3, 2))
+
+Output:
+   (0, 11418003319719161988527949411570836724227506176, 
+178405961588244985132285746181186892047843328)
+```   
+
+It's worth noting that a campaign is cancelled if the developer cancels the campaign, the campaign reaches the date of campaign termination or the budget reaches a level bellow the price paid per installation. Once a campaign is created, a smart contract event named `CampaignInformation` is broadcast containing a campaign identifier (bid), the campaign owner, package name of the application, encoded country list and version codes.
 
 ### How to cancel a campaign
 
@@ -62,7 +88,7 @@ As attention is given by a user to a campaign's app, a proof-of-attention is sub
 
 A proof-of-attention is composed by a pair (timestamp, nonce). The timestamp is given by the AppCoins SDK when a proof-of-attention nonce is calculated. Each timestamp should also be spaced 10 seconds from each other until 12 (timestamp, nonce) are calculated. A nonce is a number calculated so that the sha256 of the proof-of-attention submission begins with a predetermined number of zeros (currently 4). The algorithm used for nonce verification:
 
-```
+```python 
 byteArray = packageName
 for timestamp in timestampList:
    byteArray += timestamp
@@ -86,5 +112,6 @@ A proof-of-attention is submited to the blockchain though registerPoA function o
 
 ![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/asf-contracts/imgs/RegisterPoAAsIs.png) 
 
+Once a proof-of-attention is successfully submitted, a `PoARegistered` event is broadcast in the blockchain, containing the bid id of the campaign, the package name, timestamp list and nonce list (as part of the proof-of-attention), wallet name which submitted the proof and the country code from which the proof was submitted.
 ### How to test
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
