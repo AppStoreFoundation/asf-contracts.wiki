@@ -1,1 +1,0 @@
-Extended Advertisement Storage
