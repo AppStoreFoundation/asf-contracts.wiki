@@ -5,7 +5,7 @@
   * [Register a proof of attention](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#register-a-proof-of-attention)
   * [Get campaign details](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#how-to-get-campaign-details)
   * [Cancel a campaign](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#how-to-cancel-a-campaign)
-* [How to test](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract#how-to-test)
+* [How to test](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#how-to-test)
 
 ### Contract Architecture
 
