@@ -1,10 +1,10 @@
 ### Index
 * [Contract architecture](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#contract-architecture)
 * Features
-  * [Create a campaign](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract#how-to-create-a-campaign)
-  * [Register a proof of attention](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract#how-to-register-a-proof-of-attention)
-  * [Get campaign details](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract#how-to-get-campaign-details)
-  * [Cancel a campaign](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract#how-to-cancel-a-campaign)
+  * [Create a campaign](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#how-to-create-a-campaign)
+  * [Register a proof of attention](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#register-a-proof-of-attention)
+  * [Get campaign details](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#how-to-get-campaign-details)
+  * [Cancel a campaign](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-contract#how-to-cancel-a-campaign)
 * [How to test](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract#how-to-test)
 
 ### Contract Architecture
@@ -51,3 +51,6 @@ As Extended Advertisement contract stores PoA rewards until the address register
 Only white listed addresses are able to withdraw previously registered rewards. As presented in [User aquisition extended](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Extended), only white listed addresses are able to register a PoA. Furthermore, using Extended Advertisement contract, each time a PoA is registered, the corresponding Appcoins are internally transfered to the address registering them. 
 
 At some point the entity registering PoAs can withdraw it's funds by calling `withdraw` function. Once this function is called, all rewards balance retain for the address calling the function is transfered to the address and the balance within Extende Advertisement contract is reset to 0. 
+
+### How to test
+* [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
