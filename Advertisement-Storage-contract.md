@@ -3,7 +3,6 @@
 * [Updating a campaign information](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#updating-a-campaign-information)
 * [Reading campaign informations](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#reading-campaign-informations)
 * [How to test](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#how-to-test)
-* [How to add a new advertisement address to Advertisement contract](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract#how-to-add-a-new-advertisement-address-to-advertisement-contract)
 
 ### Functionality 
 
@@ -43,19 +42,3 @@ In order to read camapaign information it is necessary to provide the `bidId` of
 
 ### How to test
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
-
-### How to add a new advertisement address to Advertisement contract
-
-If you want to add another advertisement address to the Advertisement you can follow these steps:
- 
-1. Edit the .env file to add the new advertisement address
-2. Use the the command for the following networks:  
-    A. Development network  
-       _npm run storage_
-
-    B. Ropsten network  
-       _npm run storage:ropstem_
-
-    C. Mainnet network  
-       _npm run storage:main_
-
