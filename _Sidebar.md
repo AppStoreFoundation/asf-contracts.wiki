@@ -2,7 +2,7 @@
 
 * [Address Proxy](https://github.com/AppStoreFoundation/asf-contracts/wiki/AddressProxy-contract)
 * [Advertisement](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract)
-* [Advertisement Storage](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract)
+* [Advertisement Storage](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Storage-contract)
 * [Advertisement Finance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract)
 * [AppCoins IAB](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsIAB-contract)
 * [AppCoins Timelock](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsTimelock-contract)
