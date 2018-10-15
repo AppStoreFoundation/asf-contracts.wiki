@@ -12,7 +12,7 @@ Advertisement Storage contract is part of Advertisement contract, as explain in 
 Advertisement Storage contract stores every campaign registered for user acquisition by its developer. A campaign is registered in the Storage contract with the following information, bidId (which uniquely identifies the campaign), price which the campaign owner is willing to pay for each app instalation, the start and end dates of the campaign and finally the owner of the campaign. An additional field is registered for each campaign detailing if a campaign is still valid.
 
 ### Creating a campaign
-To create a campaign on Storage contract, an authorized address needs to issue a `setCampaign` function. Using this function, a new campaign will be created if none with the same bidId exists. When creating a campaing it is mandatory to provide all the information described earlier in this page. Thus, `setCampaign` function requires the bidId, price, budget, start and End date of the campaign, as well as a boolean issuing if a campaign is still valid and the campaign's owner address.
+To create a campaign on Storage contract, an authorized address needs to issue a `setCampaign` function. Using this function, a new campaign will be created if none with the same bidId exists. When creating a campaign it is mandatory to provide all the information described earlier in this page. Thus, `setCampaign` function requires the bidId, price, budget, start and End date of the campaign, as well as a boolean issuing if a campaign is still valid and the campaign's owner address.
 
 When creating a campaign, a `CampaignCreated` event will be issued. A `CampaignCreated` will include every information passed as argument on the `setCampaign` function.
 
