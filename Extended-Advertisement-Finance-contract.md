@@ -1,10 +1,10 @@
 ### Features
-* [Set Advertisement Storage contract address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#set-advertisement-storage-contract-address)
-* [Set main Advertisement contract address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#set-main-advertisement-contract-address)
-* [Increase developer's balance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#increase-developers-balance)
-* [Pay to specific address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#pay-to-specific-address)
-* [Withdraw](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#withdraw) 
-* [Reset contract](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract#reset-contract)
+* [Set Storage contract address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-Finance-contract#set-storage-contract-address)
+* [Set main Extended Advertisement contract address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-Finance-contract#set-main-extended-advertisement-contract-address)
+* [Increase developer's balance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-Finance-contract#increase-developers-balance)
+* [Pay to specific address](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-Finance-contract#pay-to-specific-address)
+* [Withdraw](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-Finance-contract#withdraw) 
+* [Reset contract](https://github.com/AppStoreFoundation/asf-contracts/wiki/Extended-Advertisement-Finance-contract#reset-contract)
 
 ### Functionality
 Extended Advertisement Finance contract is part of Extended Advertisement contract, as explain in the Contract Architecture section of Extended Advertisement contract. Most of the operations available in this contract are performed by a defined authorised address which will be the Extended Advertisement contract in most cases, although some operations can also be performed by the Advertisement Finance contract owner. 
