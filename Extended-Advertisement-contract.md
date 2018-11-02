@@ -62,8 +62,6 @@ At some point the entity registering PoAs can withdraw it's funds by calling `wi
 
 ![](https://raw.githubusercontent.com/wiki/AppStoreFoundation/asf-contracts/imgs/Withdraw.png)
 
-### How to test
-* [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
 
 ### Signature
 In order  to sign the message you are going to need the user private key, and the message.
@@ -90,3 +88,8 @@ web3.eth.accounts.sign(message, userPrivateKey);
 from here you will need the messageHash and the signature, then call the method bulkRegisterPoA:
 
 addInstance.bulkRegisterPoA.sendTransaction(bid, object.messageHash, object.signature, 1, {from: accounts[1]})
+
+to test the signature in the ropsten, use the deployed contract https://ropsten.etherscan.io/address/0xf1cfca1355c8ae9a98f27de6880ae9c36c676b9d
+
+### How to test
+* [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
