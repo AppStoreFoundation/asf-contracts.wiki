@@ -68,7 +68,7 @@ At some point the entity registering PoAs can withdraw it's funds by calling `wi
 ### Signature
 In order  to sign the message you are going to need the user private key, and the message.
 
-Exemple on how to sign in Javascript:
+Example on how to sign in Javascript:
 
 var userPrivateKey = "0x2bdd21761a483f71054e14f5b827213567971c676928d9a1808cbfa4b7501202";
 var message = "message";
@@ -87,3 +87,6 @@ web3.eth.accounts.sign(message, userPrivateKey);
     signature: '0xb91467e570a6466aa9e9876cbcd013baba02900b8979d43fe208a4a4f339f5fd6007e74cd82e037b800186422fc2da167c747ef045e5d18a5f5d4300f8e1a0291c'
 }
 ```
+from here you will need the messageHash and the signature, then call the method bulkRegisterPoA:
+
+addInstance.bulkRegisterPoA.sendTransaction(bid, object.messageHash, object.signature, 1, {from: accounts[1]})
