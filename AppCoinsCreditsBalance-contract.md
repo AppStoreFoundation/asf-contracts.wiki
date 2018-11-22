@@ -15,7 +15,7 @@ This method will receive an Merkle tree root hash of address balances. This will
 
 | Name | Description |
 |---|---|
-| merkleTreeHash | the Merkle tree that will validate the amount of APPC held in the contract |
+| merkleTreeHash | The Merkle tree that will validate the amount of APPC held in the contract |
 
 ### How to deposit funds
 
@@ -25,7 +25,7 @@ This method is usually called by the store. It allocates AppCoins funds that cor
 
 | Name | Description |
 |---|---|
-| amount | amount of APPC to be deposited in the contract |
+| amount | Amount of APPC to be deposited in the contract |
 
 ### Withdraw funds
 
@@ -35,4 +35,4 @@ This method is going to send funds back to the allowed sender address.This will 
 
 | Name | Description |
 |---|---|
-| amount | amount of APPC to be withdraw |
+| amount | Amount of APPC to be withdraw |
