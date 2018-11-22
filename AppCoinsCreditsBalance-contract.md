@@ -25,7 +25,7 @@ This method is usually called by the store. It allocates AppCoins funds that cor
 
 | Name | Description |
 |---|---|
-| amount | amount to be stored in the contract |
+| amount | amount of APPC to be deposited in the contract |
 
 ### Withdraw funds
 
