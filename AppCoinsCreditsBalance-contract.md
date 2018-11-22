@@ -1,39 +1,38 @@
 ### Features
 <dl>
-  <dt>Token holder contract</dt>
-  <dd>That will allow a beneficiary to extract the tokens after a given time</dd>
+  <dt>Appc holder contract</dt>
+  <dd>Verifies that the amount of APPC credits emited corresposnds to an amount of APPC</dd>
 </dl>
 
 ### How to test
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
 
-### How to Allocate funds
+### How to register proof of balance
 
-#### A. Call the method allocateFunds. You need Gas to run this command.
+####  Call the method registerBalanceProof. You need Gas to run this command.
 
-This method is usually called by the store. It allocates AppCoins funds of an address until the release time expires.
-
-| Name | Description |
-|---|---|
-| address | address of the user that will have its funds allocated   |
-| amount | amount to be allocated |
-
-
-#### B. Call the method allocateFundsBulk. You need Gas to run this command. 
-
-This method is usually called by the store. It allocates AppCoins funds of multiple addresses until the release time expires.
+This method will receive an Merkle tree root hash of address balances. This will dispatch the event BalanceProof.
 
 | Name | Description |
 |---|---|
-| addresses | array of addresses that will have its funds allocated   |
-| amounts | array of amounta to be allocated |
+| merkleTreeHash | the Merkle tree that will validate the amount of APPC held in the contract |
 
-### Release funds
+### How to deposit funds
 
-#### Call the method releaseFunds. You need Gas to run this command.
+####  Call the method depositFunds. You need Gas to run this command.
 
-This method is usually called by the store. If the release time has expired, it will release the funds to a address.
+This method is usually called by the store. It allocates AppCoins funds that correspond to the proof of balance.This will dispatch the event Deposit.
 
 | Name | Description |
 |---|---|
-| address | address of the user that will get the tokens |
+| amount | amount to be stored in the contract |
+
+### Withdraw funds
+
+#### Call the method withdrawFunds. You need Gas to run this command.
+
+This method is going to send funds back to the allowed sender address.This will dispatch the event Deposit Withdraw.
+
+| Name | Description |
+|---|---|
+| amount | amount of APPC to be withdraw |
