@@ -1,6 +1,6 @@
 ### Features
 <dl>
-  <dt>Appc holder contract</dt>
+  <dt>APPC holder contract</dt>
   <dd>Verifies that the amount of APPC credits released corresponds to an amount of APPC</dd>
 </dl>
 
