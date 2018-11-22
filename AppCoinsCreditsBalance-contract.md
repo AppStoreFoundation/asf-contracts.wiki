@@ -1,7 +1,7 @@
 ### Features
 <dl>
   <dt>Appc holder contract</dt>
-  <dd>Verifies that the amount of APPC credits emited corresposnds to an amount of APPC</dd>
+  <dd>Verifies that the amount of APPC credits released corresponds to an amount of APPC</dd>
 </dl>
 
 ### How to test
