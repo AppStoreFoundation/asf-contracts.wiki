@@ -99,4 +99,5 @@ As of today the available contract addresses  are:
 * extendedAdvertisement
 * extendedAdvertisementFinance
 * extendedAdvertisementStorage
+* appcoinscreditsbalance
 
