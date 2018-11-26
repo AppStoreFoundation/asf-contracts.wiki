@@ -1,21 +1,11 @@
 ### Features
 <dl>
   <dt>APPC holder contract</dt>
-  <dd>Verifies that the amount of APPC credits released corresponds to an amount of APPC</dd>
+  <dd>Contract that holds and verfies that the amount of APPC credits correlates to an amount of APPC</dd>
 </dl>
 
 ### How to test
 * [See how to test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
-
-### How to register proof of balance
-
-####  Call the method registerBalanceProof. You need Gas to run this command.
-
-This method will receive an Merkle tree root hash of address balances. This will dispatch the event BalanceProof.
-
-| Name | Description |
-|---|---|
-| merkleTreeHash | The Merkle tree that will validate the amount of APPC held in the contract |
 
 ### How to deposit funds
 
@@ -26,6 +16,11 @@ This method is usually called by the store. It allocates AppCoins funds that cor
 | Name | Description |
 |---|---|
 | amount | Amount of APPC to be deposited in the contract |
+| merkleTreeHash | Hash to verify the balance |
+
+Events dispacthed:
+- Deposit
+- BalanceProof
 
 ### Withdraw funds
 
@@ -36,3 +31,8 @@ This method is going to send funds back to the allowed sender address.This will 
 | Name | Description |
 |---|---|
 | amount | Amount of APPC to be withdraw |
+| merkleTreeHash | Hash to verify the balance |
+
+Events dispacthed:
+- Withdraw
+- BalanceProof
