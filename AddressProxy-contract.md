@@ -88,6 +88,7 @@ As of today the available contract addresses  are:
 * advertisement
 * advertisementFinance
 * advertisementStorage
+* appcoinscreditsbalance
 
 2. ropsten
 * appcoins
