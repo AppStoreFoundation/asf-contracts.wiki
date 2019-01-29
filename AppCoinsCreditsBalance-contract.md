@@ -24,9 +24,9 @@ Events dispacthed:
 
 ### Withdraw funds
 
-#### Call the method withdrawFunds. You need Gas to run this command.
+#### Call the method withdrawFunds. Only the owner of the contract can call this method.
 
-This method is going to send funds back to the allowed sender address.This will dispatch the event Deposit Withdraw.
+This method is going to send funds back to the Owner of the contract. This will dispatch the event Deposit Withdraw.
 
 | Name | Description |
 |---|---|
