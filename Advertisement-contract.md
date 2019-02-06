@@ -107,7 +107,7 @@ if finalHash starts with 4 leading zeros:
 else:
   return invalid
 ```
-
+**Currently the nonces of a Proof-of-attention for advertisement contract are not verified by the contract.**
 A proof-of-attention is submited to the blockchain though registerPoA function of the Advertisement contract, following the flow represented on the diagram:
 
 ![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/asf-contracts/imgs/RegisterPoAAsIs.png) 
