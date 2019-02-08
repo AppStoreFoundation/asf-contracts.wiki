@@ -5,6 +5,7 @@ Considering Advertisement Storage and Advertisement Finance contracts don't need
 
 1. Deploy Advertisement contract with the correct Advertisement Storage and Advertisement Finance contracts' addresses
 2. (Optional) If the new contract is required to keep track of campaign ids held by the old Advertisement contract, call `importBidIds` function of the new Advertisement contract with the old Advertisement contract address.
+**Note: The `importBidIds` function does not check for duplicates.**
 3. Call `setAllowedAddress` function of Advertisement Storage contract with the new Advertisement contract address
 4. Call `setAdsContractAddress` function of Advertisement Finance contract with the new Advertisement contract address
 
